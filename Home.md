@@ -98,15 +98,16 @@ https://desertbot.io/blog/raspberry-pi-battery
 
 # Reading list
 
-## Other open source laptops
+## Open source laptops
 * https://mntre.com/reform/
 * https://blogthinkbig.com/open-source-laptop
 * https://www.crowdsupply.com/sutajio-kosagi/novena
 * https://www.theverge.com/circuitbreaker/2017/2/3/14501812/olimex-teres-i-open-source-diy-laptop
 
-## Other Raspberry Pi based laptops
+## Raspberry Pi based laptops
 * https://www.instructables.com/id/Raspberry-Pi-and-Arduino-Laptop/
 * PiTop https://www.youtube.com/watch?v=DTWe7EwriiA 
+* https://www.thingiverse.com/thing:2091747
 
 ## Raspberry Pi Hats
 * https://thepihut.com/collections/raspberry-pi-hats
