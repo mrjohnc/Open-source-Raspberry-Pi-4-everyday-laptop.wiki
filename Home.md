@@ -36,39 +36,39 @@ Many technical issues are unanswered
 * How to power RP 3B+ and large screen from set of AA batteries? 
 * How to turn desktop monitor screen into laptop screen that connects to RP?
 
-##Single board computer
+## Single board computer
 Raspberry Pi 3B+ or RP0W
 
-##Case
+## Case
 3D printed in parts, make printable on smaller printer 150x150
 
-##Battery connections 
+## Battery connections 
 https://www.thingiverse.com/thing:331394
 
-##Hinge
+## Hinge
 Something based on https://www.thingiverse.com/thing:2187167,
 Could create a 360 degree hinge using two sets like Lenovo does
 
-##Keyboard 
+## Keyboard 
 Commercially available Bluetooth All in one keyboard and trackpad
 
-##Screen
+## Screen
 Cheap screen from a monitor
 Or cheap off the shelf standard part
 How to power the screen?
 https://www.raspberrypi.org/blog/the-eagerly-awaited-raspberry-pi-display/
 
-##Speakers
+## Speakers
 Don’t know
 
-##Microphone
+## Microphone
 Don’t know
 
-##Webcam
+## Webcam
 * Raspberry Pi webcam
 * Raspberry Pi Zero webcam? 
 
-##Batteries
+## Batteries
 * AA high capacity x16 or so
 * How can the laptop understand battery capacity?
 
