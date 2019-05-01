@@ -59,23 +59,23 @@ Could create a 360 degree hinge using two sets like Lenovo does
 Commercially available Bluetooth All in one keyboard and trackpad
 
 ## Screen
-Cheap screen from a monitor
-Or cheap off the shelf standard part
-How to power the screen?
+* Cheap screen from a monitor (would require AC to DC conversion of some sort?)
+* Or cheap off the shelf standard screen?
+* How to power the screen?
 https://www.raspberrypi.org/blog/the-eagerly-awaited-raspberry-pi-display/
 
 ## Speakers
-Don’t know
+* Don’t know
 
 ## Microphone
-Don’t know
+* Don’t know
 
 ## Webcam
 * Raspberry Pi webcam
 * Raspberry Pi Zero webcam? 
 
 ## Batteries
-* AA high capacity x16 or so
+* AA high capacity x16 or more?
 * How can the laptop understand battery capacity?
 
 ## On off button
