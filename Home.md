@@ -17,95 +17,89 @@ Single board computers are getting more powerful and cheaper every year, you can
 
 # Benefits 
 Much of the work has been done:
-* Existing community innovating in the hats and software for single board computers especially Raspberry Pi 
-** Raspbian OS or Ubuntu Mate
-Existing community have designed many of the 3D elements e.g 3D printed hinges 
-Rechargeable AA batteries are really cheap, you can make a high capacity battery from 16 AA rechargable batteries https://www.inchcalculator.com/mah-to-wh-calculator/
-Very cheap spare parts, a new charger is £5 
-Issues 
+* Existing community innovating in the hats and software for single board computers especially Raspberry Pi  e.g Raspbian OS or Ubuntu Mate
+* An existing community have designed many of the 3D elements e.g 3D printed hinges 
+* Rechargeable AA batteries are really cheap, you can make a high capacity battery from 16 AA rechargable batteries https://www.inchcalculator.com/mah-to-wh-calculator/
+* Very cheap spare parts, a new Raspberry Pi charger is £5 
+
+# Issues 
 Many technical issues are unanswered
-Not clear how to power screen and pi together from one set of batteries 
-Not clear how wires go through the hinge
-How to add speakers?
-How to add microphone?
-How to add webcam? RP camera + extension cable? 
+* Not clear how to power screen and pi together from one set of batteries 
+* Not clear how wires go through the hinge
+* How to add speakers?
+* How to add microphone?
+* How to add webcam? RP camera + extension cable? 
 
-Components and other research
-Main questions:
+# Components and other research
+## Main questions
+* How to power RP 3B+ and large screen from set of AA batteries? 
+* How to turn desktop monitor screen into laptop screen that connects to RP?
 
-How to power RP 3B+ and large screen from set of AA batteries? 
-
-How to turn desktop monitor screen into laptop screen that connects to RP?
-
-
-Single board computer
+##Single board computer
 Raspberry Pi 3B+ or RP0W
 
-Case
+##Case
 3D printed in parts, make printable on smaller printer 150x150
 
-Battery connections 
+##Battery connections 
 https://www.thingiverse.com/thing:331394
 
-Hinge
+##Hinge
 Something based on https://www.thingiverse.com/thing:2187167,
 Could create a 360 degree hinge using two sets like Lenovo does
 
-Keyboard 
+##Keyboard 
 Commercially available Bluetooth All in one keyboard and trackpad
 
-Screen
+##Screen
 Cheap screen from a monitor
 Or cheap off the shelf standard part
 How to power the screen?
 https://www.raspberrypi.org/blog/the-eagerly-awaited-raspberry-pi-display/
 
-Speakers
+##Speakers
 Don’t know
 
-Microphone
+##Microphone
 Don’t know
 
-Webcam
-Raspberry Pi webcam
-Raspberry Pi Zero webcam? 
+##Webcam
+* Raspberry Pi webcam
+* Raspberry Pi Zero webcam? 
 
-Batteries
-AA high capacity x16 or so
-How can the laptop understand battery capacity?
+##Batteries
+* AA high capacity x16 or so
+* How can the laptop understand battery capacity?
 
-On off button
+## On off button
 Don’t know
 
-Charger
-If charging through RP then RP charger
-If not then USB C
+## Charger
+* If charging through RP then RP charger
+* If not then USB C
 
-
-
-Battery setups  
+## Battery setups  
 https://desertbot.io/blog/raspberry-pi-battery
 
-How to make go to sleep on hinge close? 
-Don’t know
+## How to make go to sleep on hinge close? 
+* Don’t know
 
-How to keep lid closed?
-Magnets?
-Catch? (Would this also trigger sleep?)
-
-
-Reading list
-
-Other open source laptops
-https://mntre.com/reform/
-https://blogthinkbig.com/open-source-laptop
-https://www.crowdsupply.com/sutajio-kosagi/novena
-https://www.theverge.com/circuitbreaker/2017/2/3/14501812/olimex-teres-i-open-source-diy-laptop
+## How to keep lid closed?
+* Magnets?
+* Catch? (Would this also trigger sleep?)
 
 
-Other RP based laptops
-https://www.instructables.com/id/Raspberry-Pi-and-Arduino-Laptop/
-PiTop https://www.youtube.com/watch?v=DTWe7EwriiA 
+# Reading list
 
-Hats
-https://thepihut.com/collections/raspberry-pi-hats
+## Other open source laptops
+* https://mntre.com/reform/
+* https://blogthinkbig.com/open-source-laptop
+* https://www.crowdsupply.com/sutajio-kosagi/novena
+* https://www.theverge.com/circuitbreaker/2017/2/3/14501812/olimex-teres-i-open-source-diy-laptop
+
+## Other Raspberry Pi based laptops
+* https://www.instructables.com/id/Raspberry-Pi-and-Arduino-Laptop/
+* PiTop https://www.youtube.com/watch?v=DTWe7EwriiA 
+
+## Raspberry Pi Hats
+* https://thepihut.com/collections/raspberry-pi-hats
