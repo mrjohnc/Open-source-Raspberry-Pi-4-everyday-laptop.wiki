@@ -112,4 +112,3 @@ https://desertbot.io/blog/raspberry-pi-battery
 * https://thepihut.com/collections/raspberry-pi-hats
 
 ## Screens
-* https://www.youtube.com/watch?v=xsZBUjujOUU
