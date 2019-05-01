@@ -59,7 +59,8 @@ Many technical issues are unanswered
 https://www.thingiverse.com/thing:331394
 
 ## Hinge
-Something based on https://www.thingiverse.com/thing:2187167,
+* https://www.thingiverse.com/thing:2187167
+* https://www.thingiverse.com/thing:1096475
 Could create a 360 degree hinge using two sets like Lenovo does
 
 ## Keyboard 
