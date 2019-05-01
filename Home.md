@@ -108,6 +108,7 @@ https://desertbot.io/blog/raspberry-pi-battery
 * https://www.instructables.com/id/Raspberry-Pi-and-Arduino-Laptop/
 * PiTop https://www.youtube.com/watch?v=DTWe7EwriiA 
 * https://www.thingiverse.com/thing:2091747
+* https://www.thingiverse.com/thing:3194492
 
 ## Raspberry Pi Hats
 * https://thepihut.com/collections/raspberry-pi-hats
