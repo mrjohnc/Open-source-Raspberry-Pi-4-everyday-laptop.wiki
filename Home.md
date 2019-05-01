@@ -1,0 +1,111 @@
+An open source 3D printed laptop based around a single board computer e.g Raspberry Pi. We are creating a cheap reference design using off the shelf parts for people to innovate from. 
+
+# Rationale 
+
+Single board computers are getting more powerful and cheaper every year, you can run a functional PC using a Raspberry Pi. We are creating something a little like the PiTop but for a different audience and open source. It will be a project to let people learn about electronics, 3D printing and open source and make weird laptops which aren’t commercially viable e.g: 
+
+* **21 inch laptop/desktop hybrid**, many people use a laptop at home and want something large to watch films on but portability isn’t that important. Large screen laptops are kind of expensive, good quality screen laptops are all kinds of expensive. Desktop monitors are very cheap and lots are available second hand for under $20. A 21 inch laptop which can convert to a desktop using a removable bluetooth keyboard and a 360 degree hinge to allow ‘stand’ or ’tent’ mode.
+
+* **Super nerd laptop** Bring some of the ideas of the sysadmin laptop to life, mechanical keyboard, lots and lots of ports https://habr.com/en/post/437912/
+
+* **24 hour battery laptop**: lots and lots of battery capacity for people travelling a lot or without regular access to mains electricity
+
+# Design principles
+* Cheap, easily accessible parts
+* Modular
+* Keep the warranty on components used where possible e.g use a bluetooth keyboard which slots into the body of the laptop
+
+# Benefits 
+Much of the work has been done:
+* Existing community innovating in the hats and software for single board computers especially Raspberry Pi 
+** Raspbian OS or Ubuntu Mate
+Existing community have designed many of the 3D elements e.g 3D printed hinges 
+Rechargeable AA batteries are really cheap, you can make a high capacity battery from 16 AA rechargable batteries https://www.inchcalculator.com/mah-to-wh-calculator/
+Very cheap spare parts, a new charger is £5 
+Issues 
+Many technical issues are unanswered
+Not clear how to power screen and pi together from one set of batteries 
+Not clear how wires go through the hinge
+How to add speakers?
+How to add microphone?
+How to add webcam? RP camera + extension cable? 
+
+Components and other research
+Main questions:
+
+How to power RP 3B+ and large screen from set of AA batteries? 
+
+How to turn desktop monitor screen into laptop screen that connects to RP?
+
+
+Single board computer
+Raspberry Pi 3B+ or RP0W
+
+Case
+3D printed in parts, make printable on smaller printer 150x150
+
+Battery connections 
+https://www.thingiverse.com/thing:331394
+
+Hinge
+Something based on https://www.thingiverse.com/thing:2187167,
+Could create a 360 degree hinge using two sets like Lenovo does
+
+Keyboard 
+Commercially available Bluetooth All in one keyboard and trackpad
+
+Screen
+Cheap screen from a monitor
+Or cheap off the shelf standard part
+How to power the screen?
+https://www.raspberrypi.org/blog/the-eagerly-awaited-raspberry-pi-display/
+
+Speakers
+Don’t know
+
+Microphone
+Don’t know
+
+Webcam
+Raspberry Pi webcam
+Raspberry Pi Zero webcam? 
+
+Batteries
+AA high capacity x16 or so
+How can the laptop understand battery capacity?
+
+On off button
+Don’t know
+
+Charger
+If charging through RP then RP charger
+If not then USB C
+
+
+
+Battery setups  
+https://desertbot.io/blog/raspberry-pi-battery
+
+How to make go to sleep on hinge close? 
+Don’t know
+
+How to keep lid closed?
+Magnets?
+Catch? (Would this also trigger sleep?)
+
+
+Reading list
+
+Other open source laptops
+https://mntre.com/reform/
+https://blogthinkbig.com/open-source-laptop
+https://www.crowdsupply.com/sutajio-kosagi/novena
+https://www.theverge.com/circuitbreaker/2017/2/3/14501812/olimex-teres-i-open-source-diy-laptop
+
+
+Other RP based laptops
+https://www.instructables.com/id/Raspberry-Pi-and-Arduino-Laptop/
+PiTop https://www.youtube.com/watch?v=DTWe7EwriiA 
+
+Hats
+https://thepihut.com/collections/raspberry-pi-hats
