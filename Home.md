@@ -63,7 +63,7 @@ https://www.thingiverse.com/thing:331394
 * https://www.thingiverse.com/thing:1096475 could be used to create a 360 degree hinge [similar to Lenovo's hinges on its cheaper 360 degree laptop hinges](https://www.notebookcheck.net/fileadmin/Notebooks/Lenovo/Yoga_500-15IBD/LenYoga500_23.jpg) 
 
 ## Keyboard 
-Commercially available Bluetooth All in one keyboard and trackpad
+Commercially available Bluetooth All in one keyboard and trackpad e.g [Microsoft All-in-One Media Keyboard with Integrated Track Pad](https://www.microsoft.com/accessories/en-gb/products/keyboards/all-in-one-media-keyboard/n9z-00006)
 
 ## Screen
 * Cheap screen from a monitor (would require AC to DC conversion of some sort?)
