@@ -37,6 +37,12 @@ Many technical issues are unanswered
 * How to add microphone?
 * How to add webcam? RP camera + extension cable? 
 
+# Development versions
+* **Mk0.1:** Show the component working together but working off mains power (basically just a RP desktop computer with a bluetooth keyboard and trackpad combo)
+* **Mk0.2:** Show the components working together and working off a battery (current idea is quite a lot of AA batteries), this will be a real learning curve in terms of components needed, if a desktop monitor panel can be used etc.
+* **Mk0.3:** Show the Mk0.2 components fitted into a very rough laptop case
+* **Mk0.4:** Show the Mk0.2 components fitted into a slightly less terrible laptop case
+
 # Components and other research
 ## Main questions
 * How to power RP 3B+ and large screen from set of AA batteries? 
