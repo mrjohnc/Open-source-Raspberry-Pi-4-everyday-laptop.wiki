@@ -14,7 +14,7 @@ Single board computers are getting more powerful and cheaper every year, you can
 
 * **Super nerd laptop** Bring some of the ideas of the sysadmin laptop to life, mechanical keyboard, lots and lots of ports https://habr.com/en/post/437912/
 
-* **24 hour battery laptop**: lots and lots of battery capacity for people travelling a lot or without regular access to mains electricity
+* **48 hour battery laptop**: lots and lots of battery capacity for people travelling a lot or without regular access to mains electricity
 
 # Design principles
 * Everything created is free to use, change and sell (CC BY-SA, GPL 3.0 etc)
