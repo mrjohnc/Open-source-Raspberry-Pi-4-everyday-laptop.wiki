@@ -11,6 +11,7 @@ Single board computers are getting more powerful and cheaper every year, you can
 * **24 hour battery laptop**: lots and lots of battery capacity for people travelling a lot or without regular access to mains electricity
 
 # Design principles
+* Open source hardware, open source software, free to use, change and sell (CC BY-SA, GPL 3.0 etc)
 * Cheap, easily accessible parts
 * Modular
 * Keep the warranty on components used where possible e.g use a bluetooth keyboard which slots into the body of the laptop
