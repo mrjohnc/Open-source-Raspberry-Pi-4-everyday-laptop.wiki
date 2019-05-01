@@ -1,5 +1,5 @@
 <p align="center">
-  <img height="200" src="Open Source Single Board Computer Laptop.svg">
+  <img height="200" src="https://github.com/mrjohnc/Open-source-single-board-computer-laptop/blob/master/Open%20Source%20Single%20Board%20Computer%20Laptop.svg">
 </p>
 
 # Open Source Single Board Computer Laptop
