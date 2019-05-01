@@ -93,7 +93,7 @@ Don’t know
 * If not then USB C
 
 ## Battery setups  
-https://desertbot.io/blog/raspberry-pi-battery
+* Use an UBEC? e.g https://desertbot.io/blog/raspberry-pi-battery
 
 ## How to make go to sleep on hinge close? 
 * Don’t know
