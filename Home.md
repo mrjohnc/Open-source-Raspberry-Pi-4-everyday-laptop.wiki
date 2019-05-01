@@ -1,3 +1,9 @@
+<p align="center">
+  <img height="200" src="Open Source Single Board Computer Laptop.svg">
+</p>
+
+# Open Source Single Board Computer Laptop
+
 An open source 3D printed laptop based around a single board computer e.g Raspberry Pi. We are creating a cheap reference design using off the shelf parts for people to innovate from. 
 
 # Rationale 
