@@ -102,6 +102,8 @@ https://desertbot.io/blog/raspberry-pi-battery
 * Magnets?
 * Catch? (Would this also trigger sleep?)
 
+## Ports
+* Ports on the RP should be sufficient but additional ports could be added by using an off the shelf USB hub e.g https://www.anker.com/products/A7516011
 
 # Reading list
 
