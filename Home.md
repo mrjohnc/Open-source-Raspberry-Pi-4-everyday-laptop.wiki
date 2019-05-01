@@ -60,8 +60,7 @@ https://www.thingiverse.com/thing:331394
 
 ## Hinge
 * https://www.thingiverse.com/thing:2187167
-* https://www.thingiverse.com/thing:1096475
-Could create a 360 degree hinge using two sets like Lenovo does
+* https://www.thingiverse.com/thing:1096475 could be used to create a 360 degree hinge similar in function to Lenovo https://www.notebookcheck.net/fileadmin/Notebooks/Lenovo/Yoga_500-15IBD/LenYoga500_23.jpg
 
 ## Keyboard 
 Commercially available Bluetooth All in one keyboard and trackpad
