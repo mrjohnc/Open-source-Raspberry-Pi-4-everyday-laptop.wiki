@@ -43,7 +43,8 @@ Many technical issues are unanswered
 * How to turn desktop monitor screen into laptop screen that connects to RP?
 
 ## Single board computer
-Raspberry Pi 3B+ or RP0W
+* Raspberry Pi 3B+ or Raspberry Pi Zero W
+* [RP 3B+ ports diagram](https://www.theengineeringprojects.com/wp-content/uploads/2018/07/introduction-to-raspberry-pi-3-b-plus-1.jpg)
 
 ## Case
 3D printed in parts, make printable on smaller printer 150x150
