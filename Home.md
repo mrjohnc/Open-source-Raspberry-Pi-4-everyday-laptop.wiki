@@ -10,9 +10,15 @@ An open source 3D printed laptop based around a single board computer e.g Raspbe
 
 Single board computers are getting more powerful and cheaper every year, you can run a functional PC using a Raspberry Pi. We are creating something a little like the PiTop but for a different audience and open source. It will be a project to let people learn about electronics, 3D printing and open source and make weird laptops which aren’t commercially viable e.g: 
 
+* **Laptop for people with specific needs** would allows people to customise the layout of their laptop for specific physical needs eg the position of ports or trackpad, additional or alternative input devices etc.
+
+* **Ruggedised laptop: for challenging environments**, commercial ruggedised laptops are extremely expensive
+
 * **21 inch laptop/desktop hybrid**, many people use a laptop at home and want something large to watch films on but portability isn’t that important. Large screen laptops are kind of expensive, good quality screen laptops are all kinds of expensive. Desktop monitors are very cheap and lots are available second hand for under $20. A 21 inch laptop which can convert to a desktop using a removable bluetooth keyboard and a 360 degree hinge to allow ‘stand’ or ’tent’ mode.
 
 * **Super nerd laptop** Bring some of the ideas of the sysadmin laptop to life, mechanical keyboard, lots and lots of ports etc https://habr.com/en/post/437912/
+
+* **Tamper evident secure laptop**, physically locked laptop with innards and ports only accessible by opening laptop or damaging the case, the case has unique or intricate design that is hard to replicate. 
 
 * **48 hour battery laptop**: lots and lots of battery capacity for people travelling a lot, without regular access to mains electricity etc.
 
@@ -54,12 +60,15 @@ Many technical issues are unanswered
 
 ## Case
 3D printed in parts, make printable on smaller printer 150x150
+* Magnetically secured opening, magnets secured into front left and right edges of case by putting magnet in little pit and then glueing a lid on 
+* Lip on the bottom of the case like a Macbook to make it easy to open the lid
+* Design mount points for screws with M3 nuts super glued in, possibly a recess for a M3 nut and then a cover glued on top
 
 ## Battery connections 
 https://www.thingiverse.com/thing:331394
 
 ## Hinge
-* https://www.thingiverse.com/thing:2187167
+* https://www.thingiverse.com/thing:2187167 but redesign with M3 bolts and screws to make it last longer. Hinge made of three parts, two connect to the laptop and one long bar thing. Connected using M3 screws and two nuts on the end, glued washers where parts rub together, 8 washers per hinge, little channel under the washer for glue. 
 * https://www.thingiverse.com/thing:1096475 could be used to create a 360 degree hinge [similar to Lenovo's hinges on its cheaper 360 degree laptop hinges](https://www.notebookcheck.net/fileadmin/Notebooks/Lenovo/Yoga_500-15IBD/LenYoga500_23.jpg) 
 
 ## Keyboard 
