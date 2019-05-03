@@ -43,7 +43,6 @@ Many technical issues are unanswered
 * Not clear how wires go through the hinge
 * How to add speakers?
 * How to add microphone?
-* How to add webcam? RP camera + extension cable? 
 
 # Development versions
 * **Mk0.1:** Show the component working together but working off mains power (basically just a RP desktop computer with a bluetooth keyboard and trackpad combo)
