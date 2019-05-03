@@ -16,7 +16,7 @@ Single board computers are getting more powerful and cheaper every year, you can
 
 * **21 inch laptop/desktop hybrid**, many people use a laptop at home and want something large to watch films on but portability isn’t that important. Large screen laptops are kind of expensive, good quality screen laptops are all kinds of expensive. Desktop monitors are very cheap and lots are available second hand for under $20. A 21 inch laptop which can convert to a desktop using a removable bluetooth keyboard and a 360 degree hinge to allow ‘stand’ or ’tent’ mode.
 
-* **Super nerd laptop** Bring some of the ideas of the sysadmin laptop to life, mechanical keyboard, lots and lots of ports etc https://habr.com/en/post/437912/
+* **Super nerd laptop** Bring some of the ideas of the [Sysadmin Laptop](https://habr.com/en/post/437912/) to life, mechanical keyboard, lots and lots of ports etc 
 
 * **Tamper evident secure laptop**, physically locked laptop with innards and ports only accessible by opening laptop or damaging the case, the case has unique or intricate design that is hard to replicate. 
 
