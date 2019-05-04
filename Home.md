@@ -8,7 +8,7 @@ An open source 3D printed laptop based around a single board computer e.g Raspbe
 
 # Rationale 
 
-Single board computers are getting more powerful and cheaper every year, you can run a functional PC using a Raspberry Pi. We are creating something a little like the PiTop but for a different audience and open source. It will be a project to let people learn about electronics, 3D printing and open source and make weird laptops which aren’t commercially viable e.g: 
+Single board computers are getting more powerful and cheaper every year, you can run a functional PC using a Raspberry Pi. We are creating something a little like the PiTop but for a different audience and open source. It will be a project to let people learn about electronics, 3D printing and open source and make unusual laptops which aren’t commercially viable e.g: 
 
 * **Laptop for people with specific needs** would allows people to customise the layout of their laptop for specific physical needs eg the position of ports or trackpad, additional or alternative input devices etc.
 
