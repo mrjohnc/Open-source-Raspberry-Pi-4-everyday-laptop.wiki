@@ -22,6 +22,8 @@ Single board computers are getting more powerful and cheaper every year, you can
 
 * **48 hour battery laptop**: lots and lots of battery capacity for people travelling a lot, without regular access to mains electricity etc.
 
+* **Frankenstein's laptop**, often laptops can be uneconomical to repair if a single component breaks, e.g keyboard or trackpad. Takes the guts of a dead laptop and reanimates them in a new case which allows cheaper alternative components to be used.
+
 * **Phone laptop** phone as laptop's brain, connect via standard USB connection to allow phones with different USB connections to connect.
 
 # Design principles
