@@ -74,6 +74,7 @@ https://www.thingiverse.com/thing:331394
 * https://www.thingiverse.com/thing:2187167 but redesign with M3 bolts and screws to make it last longer. Hinge made of three parts, two connect to the laptop and one long bar thing. Connected using M3 screws and two nuts on the end, glued washers where parts rub together, 8 washers per hinge, little channel under the washer for glue. 
 * https://www.thingiverse.com/thing:1096475 could be used to create a 360 degree hinge [similar to Lenovo's hinges on its cheaper 360 degree laptop hinges](https://www.notebookcheck.net/fileadmin/Notebooks/Lenovo/Yoga_500-15IBD/LenYoga500_23.jpg) 
 * [M3 washer dimensions](https://www.ebolt.co.uk/flat-washer-m3-468-p.asp)
+* [M3 hex nut dimensions](https://us.misumi-ec.com/vona2/detail/221000544345/?HissuCode=HNT1F-ST3B-M3)
 
 ## Keyboard 
 Commercially available Bluetooth All in one keyboard and trackpad e.g [Microsoft All-in-One Media Keyboard with Integrated Track Pad](https://www.microsoft.com/accessories/en-gb/products/keyboards/all-in-one-media-keyboard/n9z-00006)
