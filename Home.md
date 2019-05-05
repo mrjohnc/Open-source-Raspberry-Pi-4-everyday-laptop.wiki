@@ -77,7 +77,7 @@ Many technical issues are unanswered
 
 ## Hinge
 * [**Prototype 360 degree hinge**](https://www.tinkercad.com/things/14p5RN43u7N-open-source-laptop-hinge-v01): M3 bolts and screws, four parts to connect to the laptop and one long bar. Connected using M3 screws and two nuts on the end, glued washers where parts rub together, 8 washers per hinge, little channel under the washer for glue. Not sure if measurements for holes are correct to allow free movement yet 
-* [A cable chain which could be adapted to protect the screen wires](https://www.thingiverse.com/thing:11978)
+* [A cable chain which could be adapted to protect the screen wires](https://www.thingiverse.com/thing:11978), [2](https://www.thingiverse.com/thing:1078216), [3](https://www.thingiverse.com/thing:611593)
 * [M3 washer dimensions](https://www.ebolt.co.uk/flat-washer-m3-468-p.asp)
 * [M3 hex nut dimensions](https://us.misumi-ec.com/vona2/detail/221000544345/?HissuCode=HNT1F-ST3B-M3)
 
