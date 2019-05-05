@@ -11,10 +11,11 @@ An open source 3D printed laptop based around a single board computer e.g Raspbe
 Single board computers are getting more powerful and cheaper every year, you can run a functional everyday PC using a Raspberry Pi 3B+. An open open source large screen laptop which is well designed, simple to construct with easy to source parts will allow people to learn about electronics, 3D printing and open source and make unusual variants which aren’t commercially viable.
 
 # Design principles
-* Everything created is free to use, change and sell (CC BY-SA, GPL 3.0 etc)
-* Cheap, easily accessible off the shelf parts
-* Modular
+* Everything created is free to use, change and sell (CC BY-SA, GPL 3.0 etc).
+* Made with cheap easily accessible off the shelf parts.
+* Modular, easy to experiment with one aspect of the laptop, repair and upgrade.
 * Keep the warranty on components used e.g use a bluetooth keyboard which slots into the body of the laptop
+* Made accessible through quality instructions that don't assume a high level of knowledge.
 
 # Benefits 
 Much of the work has been done:
