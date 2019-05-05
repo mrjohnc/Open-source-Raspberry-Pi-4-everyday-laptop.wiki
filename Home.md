@@ -130,16 +130,16 @@ Don’t know
 
 ## Raspberry Pi based laptops
 ### Reusable parts
-* **[Mini Raspberry Pi Handheld Notebook by adafruit] (https://www.thingiverse.com/thing:864547)**: CC BY-SA
-* **[Raspberry pi laptop by surferboy] (https://www.thingiverse.com/thing:2091747)**: CC BY-SA 
-* **[Raspberry Pi 7 inch Laptop by Slowmo5o] (https://www.thingiverse.com/thing:3134603)**: CC BY-SA
-* **[Raspberry Pi laptop for general everyday use by Mountainmanmachinest] (https://www.thingiverse.com/thing:3410107)**: CC BY-SA
-* **[Budget solid Raspberry Pi laptop with 7 inch screen by bingliang] (https://www.thingiverse.com/thing:2753563)**: CC BY-SA
+* **[Mini Raspberry Pi Handheld Notebook by adafruit](https://www.thingiverse.com/thing:864547)**: CC BY-SA
+* **[Raspberry pi laptop by surferboy](https://www.thingiverse.com/thing:2091747)**: CC BY-SA 
+* **[Raspberry Pi 7 inch Laptop by Slowmo5o](https://www.thingiverse.com/thing:3134603)**: CC BY-SA
+* **[Raspberry Pi laptop for general everyday use by Mountainmanmachinest](https://www.thingiverse.com/thing:3410107)**: CC BY-SA
+* **[Budget solid Raspberry Pi laptop with 7 inch screen by bingliang](https://www.thingiverse.com/thing:2753563)**: CC BY-SA
 
 ### No Reusable parts
 * **[Raspberry Pi and Arduino Laptop](https://www.instructables.com/id/Raspberry-Pi-and-Arduino-Laptop/)**: CC BY-SA-NC  
-* **[PiTop] (https://www.youtube.com/watch?v=DTWe7EwriiA)**: CC BY-SA-NC 
-* **[Yet Another Raspberry-pi Laptop (YARL)] (https://www.thingiverse.com/thing:3194492)**: CC BY-SA-NC-ND 
+* **[PiTop](https://www.youtube.com/watch?v=DTWe7EwriiA)**: CC BY-SA-NC 
+* **[Yet Another Raspberry-pi Laptop (YARL)](https://www.thingiverse.com/thing:3194492)**: CC BY-SA-NC-ND 
 
 ## Raspberry Pi Hats
 * https://thepihut.com/collections/raspberry-pi-hats
