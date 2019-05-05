@@ -66,6 +66,7 @@ Many technical issues are unanswered
 * Magnetically secured opening, magnets secured into front left and right edges of case by putting magnet in little pit and then glueing a lid on 
 * Lip on the bottom of the case like a Macbook to make it easy to open the lid
 * Design mount points for screws with M3 nuts super glued in, possibly a recess for a M3 nut and then a cover glued on top
+* Single board computer well protected inside, maybe additional case, no parts of the board sticking out. Take layout from existing case e.g [this one](https://www.thingiverse.com/thing:1549574).
 
 ## Battery connections 
 https://www.thingiverse.com/thing:331394
