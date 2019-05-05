@@ -10,6 +10,19 @@ An open source 3D printed laptop based around a single board computer e.g Raspbe
 
 Single board computers are getting more powerful and cheaper every year, you can run a functional everyday PC using a Raspberry Pi 3B+. An open open source large screen laptop which is well designed, simple to construct with easy to source parts will allow people to learn about electronics, 3D printing and open source and make unusual variants which aren’t commercially viable.
 
+# Design principles
+* Everything created is free to use, change and sell (CC BY-SA, GPL 3.0 etc)
+* Cheap, easily accessible off the shelf parts
+* Modular
+* Keep the warranty on components used e.g use a bluetooth keyboard which slots into the body of the laptop
+
+# Benefits 
+Much of the work has been done:
+* Existing community innovating in the hats and software for single board computers especially Raspberry Pi  e.g Raspbian OS or Ubuntu Mate
+* An existing community have designed many of the 3D elements e.g 3D printed hinges 
+* Generic batteries are really cheap e.g rechargeable AA batteries. [You can make a high capacity battery from 16 AA rechargable batteries](https://www.inchcalculator.com/mah-to-wh-calculator/). 
+* Very cheap spare parts, a new Raspberry Pi charger is £5 
+
 # Potential versions
 * **Reference version**, a well designed, simple to construct version with easy to source parts that people are able to change and adapt to their needs.
  
@@ -31,22 +44,10 @@ Single board computers are getting more powerful and cheaper every year, you can
 
 * **Non 3D printed case**, a version of the laptop using other materials to make the case for people without access to a 3D printer
 
-# Design principles
-* Everything created is free to use, change and sell (CC BY-SA, GPL 3.0 etc)
-* Cheap, easily accessible off the shelf parts
-* Modular
-* Keep the warranty on components used e.g use a bluetooth keyboard which slots into the body of the laptop
-
-# Benefits 
-Much of the work has been done:
-* Existing community innovating in the hats and software for single board computers especially Raspberry Pi  e.g Raspbian OS or Ubuntu Mate
-* An existing community have designed many of the 3D elements e.g 3D printed hinges 
-* Generic batteries are really cheap e.g rechargeable AA batteries. [You can make a high capacity battery from 16 AA rechargable batteries](https://www.inchcalculator.com/mah-to-wh-calculator/). 
-* Very cheap spare parts, a new Raspberry Pi charger is £5 
-
 # Issues 
 Many technical issues are unanswered
-* Not clear how to power screen and pi together from one set of batteries 
+* Not clear how to power screen and pi together from one set of batteries
+* Not clear which screens would be possible to use
 * Not clear how wires go through the hinge
 * How to add speakers?
 * How to add microphone?
