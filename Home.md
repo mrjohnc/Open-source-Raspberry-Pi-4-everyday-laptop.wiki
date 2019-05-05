@@ -41,7 +41,7 @@ Single board computers are getting more powerful and cheaper every year, you can
 Much of the work has been done:
 * Existing community innovating in the hats and software for single board computers especially Raspberry Pi  e.g Raspbian OS or Ubuntu Mate
 * An existing community have designed many of the 3D elements e.g 3D printed hinges 
-* Rechargeable AA batteries are really cheap, you can make a high capacity battery from 16 AA rechargable batteries https://www.inchcalculator.com/mah-to-wh-calculator/
+* Generic batteries are really cheap e.g rechargeable AA batteries. [You can make a high capacity battery from 16 AA rechargable batteries](https://www.inchcalculator.com/mah-to-wh-calculator/). 
 * Very cheap spare parts, a new Raspberry Pi charger is £5 
 
 # Issues 
@@ -72,9 +72,7 @@ Many technical issues are unanswered
 * Lip on the bottom of the case like a Macbook to make it easy to open the lid
 * Design mount points for screws with M3 nuts super glued in, possibly a recess for a M3 nut and then a cover glued on top
 * Single board computer well protected inside, maybe additional case, no parts of the board sticking out. Take layout from existing case e.g [this one](https://www.thingiverse.com/thing:1549574).
-
-## Battery connections 
-https://www.thingiverse.com/thing:331394
+* Battery connections https://www.thingiverse.com/thing:331394
 
 ## Hinge
 * [**Prototype hinge**](https://www.tinkercad.com/things/14p5RN43u7N-open-source-laptop-hinge-v01): M3 bolts and screws, four parts to connect to the laptop and one long bar. Connected using M3 screws and two nuts on the end, glued washers where parts rub together, 8 washers per hinge, little channel under the washer for glue. Not sure if measurements for holes are correct to allow free movement yet 
@@ -102,7 +100,7 @@ https://www.raspberrypi.org/blog/the-eagerly-awaited-raspberry-pi-display/
 * Raspberry Pi Zero webcam? 
 
 ## Batteries
-* AA high capacity x16 or more?
+* AA high capacity x16 or more? Or a LIPO battery or something else?
 * How can the laptop understand battery capacity?
 
 ## On off button
