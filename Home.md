@@ -123,7 +123,7 @@ Don’t know
 # Reading list
 
 ## Open source laptops 
-###With a compatible license
+### With a compatible license
 #### Raspberry Pi based laptops
 * **[Mini Raspberry Pi Handheld Notebook by adafruit](https://www.thingiverse.com/thing:864547)**: CC BY-SA
 * **[Raspberry pi laptop by surferboy](https://www.thingiverse.com/thing:2091747)**: CC BY-SA 
@@ -131,12 +131,12 @@ Don’t know
 * **[Raspberry Pi laptop for general everyday use by Mountainmanmachinest](https://www.thingiverse.com/thing:3410107)**: CC BY-SA
 * **[Budget solid Raspberry Pi laptop with 7 inch screen by bingliang](https://www.thingiverse.com/thing:2753563)**: CC BY-SA
 
-####Other hardware
-* **[MNT Reform DIY Laptop — A free and open source modular computing platform](https://source.mntmn.com/MNT/reform): GPLv3
+#### Other hardware
+* **[MNT Reform DIY Laptop — A free and open source modular computing platform](https://source.mntmn.com/MNT/reform)**: GPLv3
 * **[Novena](https://www.kosagi.com/w/index.php?title=Novena_Main_Page)**: 
 * **[OMILEX TERES](https://github.com/OLIMEX/DIY-LAPTOP)**:
 
-###Non compatible license
+### Non compatible license
 #### Raspberry Pi based laptops
 * **[Raspberry Pi and Arduino Laptop](https://www.instructables.com/id/Raspberry-Pi-and-Arduino-Laptop/)**: CC BY-SA-NC  
 * **[PiTop](https://www.youtube.com/watch?v=DTWe7EwriiA)**: CC BY-SA-NC 
