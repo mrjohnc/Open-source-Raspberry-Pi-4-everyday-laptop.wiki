@@ -54,9 +54,9 @@ Many technical issues are unanswered
 
 # Development versions
 * **Mk0.1:** Show the component working together but working off mains power, basically just a RP desktop computer with a bluetooth keyboard and trackpad in a case for the bottom half of the laptop.
-* **Mk0.2:** Show the components working together and working off a battery (current idea is quite a lot of AA batteries), this will be a real learning curve in terms of components needed, if a desktop monitor panel can be used etc.
-* **Mk0.3:** Show the Mk0.2 components fitted into a very rough laptop case
-* **Mk0.4:** Show the Mk0.2 components fitted into a slightly less terrible laptop case
+* **Mk0.2:** Show the components working together and working off some kind of battery, this will make clear which components can be used and are needed, if a desktop monitor panel can be used etc.
+* **Mk0.3:** Show the Mk0.2 version fitted into a laptop case, a first working version of the design
+* **Mk0.4:** A redesigned laptop case based on what was learnt from Mk0.3
 
 # Components and other research
 ## Main questions
