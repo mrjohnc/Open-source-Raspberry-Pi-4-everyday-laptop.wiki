@@ -68,7 +68,8 @@ Many technical issues are unanswered
 * [RP 3B+ ports diagram](https://www.theengineeringprojects.com/wp-content/uploads/2018/07/introduction-to-raspberry-pi-3-b-plus-1.jpg)
 
 ## Case
-3D printed in parts, make printable on smaller printer 150x150
+3D printed in parts, printable on small printer e.g 150x150
+* See list of existing Raspberry Pi based laptops with compatible licenses below
 * Magnetically secured opening, magnets secured into front left and right edges of case by putting magnet in little pit and then glueing a lid on 
 * Lip on the bottom of the case like a Macbook to make it easy to open the lid
 * Design mount points for screws with M3 nuts super glued in, possibly a recess for a M3 nut and then a cover glued on top
@@ -145,9 +146,6 @@ Don’t know
 * **[Raspberry Pi and Arduino Laptop](https://www.instructables.com/id/Raspberry-Pi-and-Arduino-Laptop/)**: CC BY-SA-NC  
 * **[PiTop](https://www.youtube.com/watch?v=DTWe7EwriiA)**: CC BY-SA-NC 
 * **[Yet Another Raspberry-pi Laptop (YARL)](https://www.thingiverse.com/thing:3194492)**: CC BY-SA-NC-ND 
-
-
-
 
 
 ## Raspberry Pi Hats
