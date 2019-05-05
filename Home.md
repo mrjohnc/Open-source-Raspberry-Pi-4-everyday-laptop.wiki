@@ -4,7 +4,7 @@
 
 # Open Source Single Board Computer Laptop
 
-An open source 3D printed laptop based around a single board computer e.g Raspberry Pi. We are creating a cheap reference design using off the shelf parts for people to innovate from. 
+An open source 3D printed laptop based around a single board computer e.g Raspberry Pi. A reference design which is suitable for daily use that is free to use, change and sell. Made with cheap, easily accessible off the shelf parts. The design is modular, easy to experiment with, repair and upgrade with high quality documentation.
 
 # Rationale 
 
@@ -12,10 +12,11 @@ Single board computers are getting more powerful and cheaper every year, you can
 
 # Design principles
 * Everything created is free to use, change and sell (CC BY-SA, GPL 3.0 etc).
-* Made with cheap easily accessible off the shelf parts.
+* The reference design is suitable for daily use as a laptop to encourage adoption.
+* Made with cheap, easily accessible off the shelf parts.
 * Modular, easy to experiment with one aspect of the laptop, repair and upgrade.
-* Keep the warranty on components used e.g use a bluetooth keyboard which slots into the body of the laptop
 * Made accessible through quality instructions that don't assume a high level of knowledge.
+* Keep the warranty on components used e.g use a bluetooth keyboard which slots into the body of the laptop
 
 # Benefits 
 Much of the work has been done:
