@@ -76,8 +76,8 @@ Many technical issues are unanswered
 * Battery connections https://www.thingiverse.com/thing:331394
 
 ## Hinge
-* [**Prototype hinge**](https://www.tinkercad.com/things/14p5RN43u7N-open-source-laptop-hinge-v01): M3 bolts and screws, four parts to connect to the laptop and one long bar. Connected using M3 screws and two nuts on the end, glued washers where parts rub together, 8 washers per hinge, little channel under the washer for glue. Not sure if measurements for holes are correct to allow free movement yet 
-* https://www.thingiverse.com/thing:1096475 could be used to create a 360 degree hinge [similar to Lenovo's hinges on its cheaper 360 degree laptop hinges](https://www.notebookcheck.net/fileadmin/Notebooks/Lenovo/Yoga_500-15IBD/LenYoga500_23.jpg) 
+* [**Prototype 360 degree hinge**](https://www.tinkercad.com/things/14p5RN43u7N-open-source-laptop-hinge-v01): M3 bolts and screws, four parts to connect to the laptop and one long bar. Connected using M3 screws and two nuts on the end, glued washers where parts rub together, 8 washers per hinge, little channel under the washer for glue. Not sure if measurements for holes are correct to allow free movement yet 
+* [A cable chain which could be adapted to protect the screen wires](https://www.thingiverse.com/thing:11978)
 * [M3 washer dimensions](https://www.ebolt.co.uk/flat-washer-m3-468-p.asp)
 * [M3 hex nut dimensions](https://us.misumi-ec.com/vona2/detail/221000544345/?HissuCode=HNT1F-ST3B-M3)
 
