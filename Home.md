@@ -138,14 +138,16 @@ Don’t know
 
 #### Other hardware
 * **[MNT Reform DIY Laptop — A free and open source modular computing platform](https://source.mntmn.com/MNT/reform)**: GPLv3
-* **[Novena](https://www.kosagi.com/w/index.php?title=Novena_Main_Page)**: 
-* **[OMILEX TERES](https://github.com/OLIMEX/DIY-LAPTOP)**:
 
 ### Non compatible license
 #### Raspberry Pi based laptops
 * **[Raspberry Pi and Arduino Laptop](https://www.instructables.com/id/Raspberry-Pi-and-Arduino-Laptop/)**: CC BY-SA-NC  
 * **[PiTop](https://www.youtube.com/watch?v=DTWe7EwriiA)**: CC BY-SA-NC 
 * **[Yet Another Raspberry-pi Laptop (YARL)](https://www.thingiverse.com/thing:3194492)**: CC BY-SA-NC-ND 
+
+### Unclear licenses
+* **[Novena](https://www.kosagi.com/w/index.php?title=Novena_Main_Page)**: 
+* **[OMILEX TERES](https://github.com/OLIMEX/DIY-LAPTOP)**:
 
 
 ## Raspberry Pi Hats
