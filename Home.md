@@ -53,11 +53,18 @@ Many technical issues are unanswered
 * How to add speakers?
 * How to add microphone?
 
-# Development versions
-* **Mk0.1:** Show the component working together but working off mains power, basically just a RP desktop computer with a bluetooth keyboard and trackpad in a case for the bottom half of the laptop. STL files are on Github with simple instructions.
+# Development
+## Current version
+* **Mk0.0:** A plan; introduction, design principles, potential versions, research fo potential components.
+
+## Future versions
+* **Mk0.1:** Show the component working together but working off mains power, basically just a RP desktop computer with a bluetooth keyboard and trackpad in a case for the bottom half of the laptop. STL files are on Github with simple instructions of how to assemble.
 * **Mk0.2:** Show the components working together and working off some kind of battery, this will make clear which components can be used and are needed, if a desktop monitor panel can be used etc. Simple but complete instructions.
 * **Mk0.3:** Show the Mk0.2 version fitted into a laptop case, a first working version of the design, updated STL files are on Github, simple but complete instructions.
 * **Mk0.4:** A redesigned laptop case based on what was learnt from Mk0.3. Updated STL files are on Github with good quality build instructions. The first really usable version.
+
+## Past versions
+* Soon
 
 # Components and other research
 ## Main questions
