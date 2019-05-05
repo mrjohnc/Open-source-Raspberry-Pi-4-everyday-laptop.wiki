@@ -26,6 +26,8 @@ Single board computers are getting more powerful and cheaper every year, you can
 
 * **Phone laptop** phone as laptop's brain, connect via standard USB connection to allow phones with different USB connections to connect.
 
+* **Non 3D printed case**, a version of the laptop using other materials to make the case for people without access to a 3D printer
+
 # Design principles
 * Everything created is free to use, change and sell (CC BY-SA, GPL 3.0 etc)
 * Cheap, easily accessible off the shelf parts
