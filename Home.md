@@ -16,7 +16,7 @@ Single board computers are getting more powerful and cheaper every year, you can
 * Made with cheap, easily accessible off the shelf parts.
 * Modular, easy to experiment with one aspect of the laptop, repair and upgrade.
 * Made accessible through quality instructions that don't assume a high level of knowledge.
-* Keep the warranty on components used e.g use a bluetooth keyboard which slots into the body of the laptop
+* Keep the warranty on components used e.g use a bluetooth media keyboard (with integrated trackpad) which slots into the body of the laptop
 
 # Benefits 
 Much of the work has been done:
@@ -59,7 +59,7 @@ Many technical issues are unanswered
 * **Mk0.0:** A plan; introduction, design principles, potential versions, research fo potential components.
 
 ## Future versions
-* **Mk0.1:** Show the component working together but working off mains power, basically just a RP desktop computer with a bluetooth keyboard and trackpad in a case for the bottom half of the laptop. STL files are on Github with simple instructions of how to assemble.
+* **Mk0.1:** Show the component working together but working off mains power, basically just a RP desktop computer with a bluetooth media keyboard in a case for the bottom half of the laptop. STL files are on Github with simple instructions of how to assemble.
 * **Mk0.2:** Show the components working together and working off some kind of battery, this will make clear which components can be used and are needed, if a desktop monitor panel can be used etc. Simple but complete instructions.
 * **Mk0.3:** Show the Mk0.2 version fitted into a laptop case, a first working version of the design, updated STL files are on Github, simple but complete instructions.
 * **Mk0.4:** A redesigned laptop case based on what was learnt from Mk0.3. Updated STL files are on Github with good quality build instructions. The first really usable version.
@@ -92,7 +92,7 @@ Many technical issues are unanswered
 * [M3 hex nut dimensions](https://us.misumi-ec.com/vona2/detail/221000544345/?HissuCode=HNT1F-ST3B-M3)
 
 ## Keyboard 
-Commercially available Bluetooth All in one keyboard and trackpad e.g [Microsoft All-in-One Media Keyboard with Integrated Track Pad](https://www.microsoft.com/accessories/en-gb/products/keyboards/all-in-one-media-keyboard/n9z-00006)
+Commercially available Bluetooth All in one media keyboard (with integrated trackpad) e.g [Microsoft All-in-One Media Keyboard with Integrated Track Pad](https://www.microsoft.com/accessories/en-gb/products/keyboards/all-in-one-media-keyboard/n9z-00006)
 
 ## Screen
 * Cheap screen from a monitor (would require AC to DC conversion of some sort?)
