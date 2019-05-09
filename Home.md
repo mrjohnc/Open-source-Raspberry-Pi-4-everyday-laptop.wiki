@@ -84,6 +84,7 @@ Many technical issues are unanswered
 * Design mount points for screws with M3 nuts super glued in, possibly a recess for a M3 nut and then a cover glued on top
 * Single board computer well protected inside, maybe additional case, no parts of the board sticking out. Take layout from existing case e.g [this one](https://www.thingiverse.com/thing:1549574).
 * Battery connections https://www.thingiverse.com/thing:331394
+* Clear Raspberry Pi branding with the [Raspberry Pi logo on the lid](https://icons8.com/icon/11287/raspberry-pi)
 
 ## Hinge
 * [**Prototype 360 degree hinge**](https://www.tinkercad.com/things/14p5RN43u7N-open-source-laptop-hinge-v01): M3 bolts and screws, four parts to connect to the laptop and one long bar. Connected using M3 screws and two nuts on the end, glued washers where parts rub together, 8 washers per hinge, little channel under the washer for glue. Not sure if measurements for holes are correct to allow free movement yet 
