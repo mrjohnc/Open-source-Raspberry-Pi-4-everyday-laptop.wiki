@@ -49,10 +49,10 @@ Much of the work has been done:
 # Issues 
 Many technical issues are unanswered
 * Not clear how to power screen and pi together from one set of batteries
-* Not clear which screens would be possible to use
-* Not clear how wires go through the hinge
-* How to add speakers?
-* How to add microphone?
+* Not clear which screens would be possible to use e.g laptop screens, desktop screens, screens with specific power requirements etc
+* Not clear how wires pass between the screen part of the laptop and the base
+* How to add speakers
+* How to add a microphone
 
 # Development
 ## Current version
