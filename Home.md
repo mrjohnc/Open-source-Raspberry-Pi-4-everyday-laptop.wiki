@@ -152,7 +152,7 @@ Don’t know
 ### Non compatible license
 #### Raspberry Pi based laptops
 * **[Raspberry Pi and Arduino Laptop](https://www.instructables.com/id/Raspberry-Pi-and-Arduino-Laptop/)**: CC BY-SA-NC  
-* **[PiTop](https://www.youtube.com/watch?v=DTWe7EwriiA)**: CC BY-SA-NC 
+* **[PiTop](https://www.youtube.com/watch?v=DTWe7EwriiA)**: CC BY-SA-NC + [GitHub repository](https://github.com/pi-top)
 * **[Yet Another Raspberry-pi Laptop (YARL)](https://www.thingiverse.com/thing:3194492)**: CC BY-SA-NC-ND 
 
 ### Unclear licenses
