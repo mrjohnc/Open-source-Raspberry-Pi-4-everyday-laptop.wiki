@@ -22,7 +22,7 @@ Single board computers are getting more powerful and cheaper every year, you can
 Much of the work has been done:
 * Existing community innovating in the hats and software for single board computers especially Raspberry Pi  e.g Raspbian OS or Ubuntu Mate
 * An existing community have designed many of the 3D elements e.g 3D printed hinges 
-* Generic batteries are really cheap e.g rechargeable AA batteries. [You can make a high capacity battery from 16 AA rechargable batteries](https://www.inchcalculator.com/mah-to-wh-calculator/). 
+* Generic batteries are really cheap e.g rechargeable AA batteries. [16 AA rechargable batteries have a high capacity](https://www.inchcalculator.com/mah-to-wh-calculator/). 
 * Very cheap spare parts, a new Raspberry Pi charger is £5 
 
 # Potential versions
