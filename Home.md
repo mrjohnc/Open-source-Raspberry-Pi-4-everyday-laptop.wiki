@@ -158,7 +158,8 @@ Don’t know
 ### Unclear licenses
 * **[Novena](https://www.kosagi.com/w/index.php?title=Novena_Main_Page)**: 
 * **[OMILEX TERES](https://github.com/OLIMEX/DIY-LAPTOP)**:
-
+* **[RasPSION](https://hackaday.com/2016/07/08/beautiful-raspberry-pi-laptop-inspired-by-psion/)
+* **[hgTerm](https://hyperglitch.com/articles/hgterm)
 
 ## Raspberry Pi Hats
 * https://thepihut.com/collections/raspberry-pi-hats
