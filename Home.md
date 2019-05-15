@@ -31,9 +31,9 @@ Much of the work has been done:
 * **Laptop for people with specific needs** would allows people to customise the layout of their laptop for specific physical needs eg the position of ports or trackpad, additional or alternative input devices etc.
 
 * **Ruggedised laptop**, commercial ruggedised laptops are extremely expensive, ruggedised laptops cold be used for:
-** children, with an additional handle like an OLPC and nice colours
-** for environments with potential for impact damage and dirt
-** for humid environments
+1. children, with an additional handle like an OLPC and nice colours
+2. for environments with potential for impact damage and dirt
+3. for humid environments
 
 * **21 inch laptop/desktop hybrid**, many people use a laptop at home and want something large to watch films on but portability isn’t that important. Large screen laptops are kind of expensive, good quality screen laptops are all kinds of expensive. Desktop monitors are very cheap and lots are available second hand for under $20. A 21 inch laptop which can convert to a desktop using a removable bluetooth keyboard and a 360 degree hinge to allow ‘stand’ or ’tent’ mode.
 
