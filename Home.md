@@ -4,11 +4,11 @@
 
 # Open Source Single Board Computer Laptop
 
-An open source 3D printed laptop based around a single board computer e.g Raspberry Pi. A reference design which is suitable for daily use that is free to use, change and sell. Made with cheap, easily accessible off the shelf parts. The design is modular, easy to experiment with, repair and upgrade with high quality documentation.
+An open source 3D printed laptop based around a Raspberry Pi 4. A reference design which is suitable for daily use that is free to use, change and sell. Made with cheap, easily accessible off the shelf parts. The design is modular, easy to experiment with, repair and upgrade with high quality documentation.
 
 # Rationale 
 
-Single board computers are getting more powerful and cheaper every year, you can run a functional everyday PC using a Raspberry Pi 3B+. An open open source large screen laptop which is well designed, simple to construct with easy to source parts will allow people to learn about electronics, 3D printing and open source and make unusual variants which aren’t commercially viable.
+Single board computers are getting more powerful and cheaper every year, you can run a functional everyday PC using a Raspberry Pi 4. An open open source large screen laptop which is well designed, simple to construct with easy to source parts will allow people to learn about electronics, 3D printing and open source and make unusual variants which aren’t commercially viable.
 
 # Design principles
 * Everything created is free to use, change and sell (CC BY-SA, GPL 3.0 etc).
@@ -76,8 +76,7 @@ Many technical issues are unanswered
 * How to turn desktop monitor screen into laptop screen that connects to RP?
 
 ## Single board computer
-* Raspberry Pi 3B+ or Raspberry Pi Zero W
-* [RP 3B+ ports diagram](https://www.theengineeringprojects.com/wp-content/uploads/2018/07/introduction-to-raspberry-pi-3-b-plus-1.jpg)
+* Raspberry Pi 4
 
 ## Case
 3D printed in parts, printable on small printer e.g 150x150
