@@ -2,7 +2,7 @@
   <img height="200" src="https://github.com/mrjohnc/Open-source-single-board-computer-laptop/blob/master/Open%20Source%20Single%20Board%20Computer%20Laptop.svg">
 </p>
 
-# Open Source Single Board Computer Laptop
+# Open Source Raspberry Pi 4 everyday laptop
 
 An open source 3D printed laptop based around a Raspberry Pi 4. A reference design which is suitable for daily use that is free to use, change and sell. Made with cheap, easily accessible off the shelf parts. The design is modular, easy to experiment with, repair and upgrade with high quality documentation.
 
