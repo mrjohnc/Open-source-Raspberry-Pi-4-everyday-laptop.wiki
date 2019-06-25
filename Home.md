@@ -116,6 +116,7 @@ https://www.raspberrypi.org/blog/the-eagerly-awaited-raspberry-pi-display/
 ## Batteries
 * AA high capacity x16 or more? Or a LIPO battery or something else?
 * How can the laptop understand battery capacity?
+* Existing project https://www.raspberrypi-spy.co.uk/2013/02/running-a-raspberry-pi-from-6-aa-batteries/
 
 ## On off button
 Don’t know
